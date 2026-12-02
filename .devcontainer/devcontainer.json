@@ -1,5 +1,5 @@
 {
-    "image": "swift:latest",
+    "image": "swift:6.4.3-trixie",
     "customizations": {
         "vscode": {
             "extensions": [
